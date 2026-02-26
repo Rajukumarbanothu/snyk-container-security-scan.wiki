@@ -72,3 +72,5 @@ Total Vulnerabilities Found: 39
 Vulnerabilities categorized by severity (Critical, High, Medium, Low)
 
 Detailed findings are available in the generated report files.
+
+
